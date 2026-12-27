@@ -1,3 +1,7 @@
+# WARNING: archived
+
+Any updated source can be found on [Codeberg](https://codeberg.org/krpors/gimlet).
+
 # Gimlet
 
 GImlet is an attempt to make a useful query application. Users can create their
